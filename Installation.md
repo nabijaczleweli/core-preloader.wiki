@@ -4,7 +4,6 @@
 ```html
 <script type="text/javascript" src="https://raw.githubusercontent.com/nabijaczleweli/core-preloader/master/preloader.min.js"></script>
 ```
-Note that you must download a copy of the source in local JavaScript file.
 
 # Testing Installation #
 Once included in the project, you can test the new available methods provided by CF:
