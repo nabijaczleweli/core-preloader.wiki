@@ -1,1 +1,0 @@
-https://github.com/nabijaczleweli/core-preloader.wiki.git
