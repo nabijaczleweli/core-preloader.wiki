@@ -3,7 +3,7 @@
   * [Download](Download)
   * [Install](Installation)
 * Reference Guide
-  * [Preloading](Preloading)
-    * [Script autoloader](ScriptAutoloader)
+  * Preloading
+	  * [Script autoloader](ScriptAutoloader)
     * [Image preloading](ImagePreloading)
 
