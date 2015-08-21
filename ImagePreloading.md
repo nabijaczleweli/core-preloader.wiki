@@ -1,13 +1,11 @@
 # Introduction #
-
-Core Framework utilizes fast algorithm for preloading images in parallel, thus reducing the response time of an application. Instead of sequential loading, CF's preloader loads an array of images in parallel.
+*core-preloader* utilizes a fast algorithm for preloading images in parallel, thus reducing the response time of an application. Instead of sequential loading, *core-preloader* loads an array of images in parallel.
 
 
 # Preloading images #
-Example of image preloading with Core Framework:
-```
-Core.preloader.queue(
-[
+Example of image preloading with *core-preloader*:
+```JavaScript
+new preloader(ev => alert('All ' + ev.images.length + ' images loaded in ' + ev.time + 'ms'),
 	'../../../../explorer/1.jpg',
 	'../../../../explorer/2.jpg',
 	'../../../../explorer/3.jpg',
@@ -22,33 +20,15 @@ Core.preloader.queue(
 	'../../../../explorer/22.jpg',
 	'../../../../explorer/13.jpg',
 	'../../../../explorer/14.jpg'
-]).preload(function(ui)
-{
-	alert('All loaded in ' + ui.time + ' sec.');
-})
+);
 ```
 
-In the example above Core Framework will preload an array of images passed as argument of **queue()** method and then will execute a callback function passed as argument of **preload()** method once all images are preloaded successfully.
+In the example above *core-preloader* will preload images passed as arguments of the constructor of the `preloader` class and then will execute a callback function also passed as an argument once all images are preloaded successfully.
 
-# Preloading anchor hrefs #
-Sometimes one may need to load images from anchor href attribute. In the following example there is simple implementation of how to achieve this:
-```
-var images = $('a').map(function()
-{
-	return $(this).attr('href');
-}).get();
-
-Core.preloader.queue(images).preload(function(ui)
-{
-	alert('All loaded in ' + ui.time + ' sec.');
-})
-```
 # Preload CSS Images #
 
 One may need to preload CSS images. Core Framework finds images used in available CSS sheets and preloads them on demand. Example:
+```JavaScript
+new preloader(ev => alert('All ' + ev.images.length + ' CSS images loaded in ' + ev.time + 'ms')).preloadCssImages();
 ```
-Core.preloader.preloadCssImages(function(ui)
-{
-	alert('All CSS images preloaded in ' + ui.time + ' sec.');
-});
-```
+

@@ -1,27 +1,14 @@
 # Installation #
-
-Core Framework is easy to use. All you need is to include it in your projects.
-  1. **Include directly from SVN**
-```
-<script type="text/javascript" src="http://core-framework.googlecode.com/svn/trunk/core.js"></script>
-```
-  1. **Include from local project files**
-```
-<script type="text/javascript" src="scripts/core.js"></script>
+*core-preloader* is easy to use. All you need is to include it in your projects.
+  1. **Include from the CDN**
+```html
+<script type="text/javascript" src="https://raw.githubusercontent.com/nabijaczleweli/core-preloader/master/preloader.min.js"></script>
 ```
 Note that you must download a copy of the source in local JavaScript file.
+
 # Testing Installation #
 Once included in the project, you can test the new available methods provided by CF:
+```JavaScript
+new preloader(ev => alert('It werks!'), 'NONEXISTANTIMAGE')
 ```
-Core.define('My.own.class',
-{
-    myMethod: function()
-    {
-        alert('It works')
-    }
-}
 
-var ob = new My.own.class();
-ob.myMethod() /* Alerts It works */
-
-```

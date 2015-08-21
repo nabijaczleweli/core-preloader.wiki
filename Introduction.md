@@ -3,7 +3,7 @@
 *core-preloader* is nabijaczleweli's port (and rewrite) of a part of Creozon's platform for building OOP applications in JavaScript. It allows for doing a cool thing, that is preloading to be implemented with ease.
 
 ### Requirements ###
-  1. an ES6-conformat browser
+  1. an ES6-conformant browser
 
 ### Features ###
   1. Autoload
