@@ -6,5 +6,4 @@
   * [Preloading](Preloading)
     * [Script autoloader](ScriptAutoloader)
     * [Image preloading](ImagePreloading)
-      * [Preload CSS images](PreloadCSSImages)
 
