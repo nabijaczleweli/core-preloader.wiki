@@ -1,10 +1,8 @@
-# Download Core Framework #
+# Download *core-preloader* #
 
-Grab the latest version of CF
+Use [the CDN](https://raw.github.com/nabijaczleweli/core-preloader/master/preloader.min.js) with the newest version
 
-Current release: _1.0.3_
+Current release: *newest* (I'm really bad at versioning)
 
-Development (**_~26 KB_**, Uncompressed code)
-```
-http://core-framework.googlecode.com/svn/trunk/core-1.0.5.js
-```
+[Development](https://raw.github.com/nabijaczleweli/core-preloader/master/preloader.js) (**_~6 KB_**, Not minified)
+
