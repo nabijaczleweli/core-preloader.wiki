@@ -4,6 +4,6 @@
   * [Install](Installation)
 * Reference Guide
   * Preloading
-	  * [Script autoloader](ScriptAutoloader)
+	  * [Script auto loader](ScriptAutoloader)
     * [Image preloading](ImagePreloading)
 

@@ -6,5 +6,5 @@
 Current release: *newest* (I'm really bad at versioning)
 
   * [Development](https://rawgit.com/nabijaczleweli/core-preloader/master/preloader.js) (**_~6 KB_**, not minified)
-  * [ES5 development](https://rawgit.com/nabijaczleweli/core-preloader/master/preloader.es5.js) (**_~15 KB_**, not minified, with codemap)
+  * [ES5 development](https://rawgit.com/nabijaczleweli/core-preloader/master/preloader.es5.js) (**_~15 KB_**, not minified, with code map)
 

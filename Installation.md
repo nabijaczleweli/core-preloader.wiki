@@ -1,11 +1,11 @@
 # Installation #
 *core-preloader* is easy to use. All you need is to include it in your projects.
   1. **Include from the CDN** (ES6)
-```html
+```HTML
 <script type="text/javascript" src="https://cdn.rawgit.com/nabijaczleweli/core-preloader/master/preloader.min.js"></script>
 ```
   2. **Include from the CDN** (ES5)
-```html
+```HTML
 <script type="text/javascript" src="https://cdn.rawgit.com/nabijaczleweli/core-preloader/master/preloader.es5.min.js"></script>
 ```
 
