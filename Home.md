@@ -1,4 +1,4 @@
-*core-preloader* is a simple library for preloading images, either manually specified or from currently loaded CSS.
+*core-preloader* is a simple library for preloading images, either specified manually or from currently loaded CSS.
 
 ## Usage ##
 
