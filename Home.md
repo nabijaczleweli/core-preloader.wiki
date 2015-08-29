@@ -96,7 +96,7 @@ new preloader((ev) => console.log(`Preloaded ${ev.images.length} images in ${ev.
 ).preload();
 ```
 Prints:  
-> Preloaded 2 images in 110ms
+> Preloaded 2 images in *&lt;time&gt;*\*ms
 
 ##### Preload images from CSS #####
 
@@ -118,4 +118,7 @@ let prel = new preloader;
 prel.preloadCSSImages((ev) => console.log(`Preloaded ${ev.images.length} images from CSS in ${ev.time}ms`));
 ```
 Prints
-> Preloaded 2 images from CSS in 2026ms
+> Preloaded 2 images from CSS in *&lt;time&gt;*\*ms
+  
+  <br />
+\* <sub>concrete values omitted to avoid confusion</sub>
